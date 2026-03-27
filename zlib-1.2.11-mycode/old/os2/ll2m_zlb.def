@@ -1,0 +1,51 @@
+;
+; Slightly modified version of ../nt/ll2m_zlb.dnt :-)
+;
+
+LIBRARY		Z
+DESCRIPTION	"Zlib compression library for OS/2"
+CODE		PRELOAD MOVEABLE DISCARDABLE
+DATA		PRELOAD MOVEABLE MULTIPLE
+
+EXPORTS
+    ll2m_a32
+    ll2m_cmp
+    ll2m_c32
+    ll2m_dfl
+    deflateCopy
+    ll2m_dfl_end
+    ll2m_dfl_init2
+    ll2m_dfl_init
+    deflateParams
+    deflateReset
+    deflateSetDictionary
+    ll2m_gzc
+    gzdopen
+    gzerror
+    gzflush
+    gzopen
+    ll2m_gzr
+    ll2m_gzw
+    ll2m_ifl
+    ll2m_ifl_end
+    ll2m_ifl_init2
+    ll2m_ifl_init
+    inflateReset
+    inflateSetDictionary
+    inflateSync
+    uncompress
+    ll2m_zver_fn
+    gzprintf
+    gzputc
+    gzgetc
+    gzseek
+    gzrewind
+    gztell
+    gzeof
+    gzsetparams
+    ll2m_err_fn
+    inflateSyncPoint
+    get_crc_table
+    compress2
+    gzputs
+    gzgets

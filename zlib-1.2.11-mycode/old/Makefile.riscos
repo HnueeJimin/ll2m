@@ -1,0 +1,151 @@
+# Project:   zlib_1_03
+# Patched for ll2m_zlb 1.1.2 rw@shadow.org.uk 19980430
+# test works out-of-the-box, installs `somewhere' on demand
+
+# Toolflags:
+CCflags = -c -depend !Depend -IC: -g -throwback  -DRISCOS  -fah
+C++flags = -c -depend !Depend -IC: -throwback
+Linkflags = -aif -c++ -o $@
+ObjAsmflags = -throwback -NoCache -depend !Depend
+CMHGflags =
+LibFileflags = -c -l -o $@
+Squeezeflags = -o $@
+
+# change the line below to where _you_ want the library installed.
+libdest = lib:ll2m_zlb
+
+# Final targets:
+@.lib:   @.o.ll2m_a32 @.o.ll2m_cmp @.o.ll2m_c32 @.o.ll2m_dfl @.o.gzio \
+        @.o.infblock @.o.infcodes @.o.ll2m_iff @.o.ll2m_ifl @.o.ll2m_ift @.o.infutil @.o.ll2m_tre \
+        @.o.ll2m_unc @.o.ll2m_zut
+        LibFile $(LibFileflags) @.o.ll2m_a32 @.o.ll2m_cmp @.o.ll2m_c32 @.o.ll2m_dfl \
+        @.o.gzio @.o.infblock @.o.infcodes @.o.ll2m_iff @.o.ll2m_ifl @.o.ll2m_ift @.o.infutil \
+        @.o.ll2m_tre @.o.ll2m_unc @.o.ll2m_zut
+test:   @.minigzip @.example @.lib
+	@copy @.lib @.libc  A~C~DF~L~N~P~Q~RS~TV
+	@echo running tests: hang on.
+	@/@.minigzip -f -9 libc
+	@/@.minigzip -d libc-gz
+	@/@.minigzip -f -1 libc
+	@/@.minigzip -d libc-gz
+	@/@.minigzip -h -9 libc
+	@/@.minigzip -d libc-gz
+	@/@.minigzip -h -1 libc
+	@/@.minigzip -d libc-gz
+	@/@.minigzip -9 libc
+	@/@.minigzip -d libc-gz
+	@/@.minigzip -1 libc
+	@/@.minigzip -d libc-gz
+	@diff @.lib @.libc
+	@echo that should have reported '@.lib and @.libc identical' if you have diff.
+	@/@.example @.fred @.fred
+	@echo that will have given lots of hello!'s.
+
+@.minigzip:   @.o.minigzip @.lib C:o.Stubs
+        Link $(Linkflags) @.o.minigzip @.lib C:o.Stubs
+@.example:   @.o.example @.lib C:o.Stubs
+        Link $(Linkflags) @.o.example @.lib C:o.Stubs
+
+install: @.lib
+	cdir $(libdest)
+	cdir $(libdest).h
+	@copy @.h.ll2m_zlb $(libdest).h.ll2m_zlb A~C~DF~L~N~P~Q~RS~TV
+	@copy @.h.ll2m_zcf $(libdest).h.ll2m_zcf A~C~DF~L~N~P~Q~RS~TV
+	@copy @.lib $(libdest).lib  A~C~DF~L~N~P~Q~RS~TV
+	@echo okay, installed ll2m_zlb in $(libdest)
+
+clean:; remove @.minigzip
+	remove @.example
+	remove @.libc
+	-wipe @.o.* F~r~cV
+	remove @.fred
+
+# User-editable dependencies:
+.c.o:
+        cc $(ccflags) -o $@ $<
+
+# Static dependencies:
+
+# Dynamic dependencies:
+o.example:	c.example
+o.example:	h.ll2m_zlb
+o.example:	h.ll2m_zcf
+o.minigzip:	c.minigzip
+o.minigzip:	h.ll2m_zlb
+o.minigzip:	h.ll2m_zcf
+o.ll2m_a32:	c.ll2m_a32
+o.ll2m_a32:	h.ll2m_zlb
+o.ll2m_a32:	h.ll2m_zcf
+o.ll2m_cmp:	c.ll2m_cmp
+o.ll2m_cmp:	h.ll2m_zlb
+o.ll2m_cmp:	h.ll2m_zcf
+o.ll2m_c32:	c.ll2m_c32
+o.ll2m_c32:	h.ll2m_zlb
+o.ll2m_c32:	h.ll2m_zcf
+o.ll2m_dfl:	c.ll2m_dfl
+o.ll2m_dfl:	h.ll2m_dfl
+o.ll2m_dfl:	h.ll2m_zut
+o.ll2m_dfl:	h.ll2m_zlb
+o.ll2m_dfl:	h.ll2m_zcf
+o.gzio:	c.gzio
+o.gzio:	h.ll2m_zut
+o.gzio:	h.ll2m_zlb
+o.gzio:	h.ll2m_zcf
+o.infblock:	c.infblock
+o.infblock:	h.ll2m_zut
+o.infblock:	h.ll2m_zlb
+o.infblock:	h.ll2m_zcf
+o.infblock:	h.infblock
+o.infblock:	h.ll2m_ift
+o.infblock:	h.infcodes
+o.infblock:	h.infutil
+o.infcodes:	c.infcodes
+o.infcodes:	h.ll2m_zut
+o.infcodes:	h.ll2m_zlb
+o.infcodes:	h.ll2m_zcf
+o.infcodes:	h.ll2m_ift
+o.infcodes:	h.infblock
+o.infcodes:	h.infcodes
+o.infcodes:	h.infutil
+o.infcodes:	h.ll2m_iff
+o.ll2m_iff:	c.ll2m_iff
+o.ll2m_iff:	h.ll2m_zut
+o.ll2m_iff:	h.ll2m_zlb
+o.ll2m_iff:	h.ll2m_zcf
+o.ll2m_iff:	h.ll2m_ift
+o.ll2m_iff:	h.infblock
+o.ll2m_iff:	h.infcodes
+o.ll2m_iff:	h.infutil
+o.ll2m_iff:	h.ll2m_iff
+o.ll2m_ifl:	c.ll2m_ifl
+o.ll2m_ifl:	h.ll2m_zut
+o.ll2m_ifl:	h.ll2m_zlb
+o.ll2m_ifl:	h.ll2m_zcf
+o.ll2m_ifl:	h.infblock
+o.ll2m_ift:	c.ll2m_ift
+o.ll2m_ift:	h.ll2m_zut
+o.ll2m_ift:	h.ll2m_zlb
+o.ll2m_ift:	h.ll2m_zcf
+o.ll2m_ift:	h.ll2m_ift
+o.ll2m_ift:	h.inffixed
+o.infutil:	c.infutil
+o.infutil:	h.ll2m_zut
+o.infutil:	h.ll2m_zlb
+o.infutil:	h.ll2m_zcf
+o.infutil:	h.infblock
+o.infutil:	h.ll2m_ift
+o.infutil:	h.infcodes
+o.infutil:	h.infutil
+o.ll2m_tre:	c.ll2m_tre
+o.ll2m_tre:	h.ll2m_dfl
+o.ll2m_tre:	h.ll2m_zut
+o.ll2m_tre:	h.ll2m_zlb
+o.ll2m_tre:	h.ll2m_zcf
+o.ll2m_tre:	h.ll2m_tre
+o.ll2m_unc:	c.ll2m_unc
+o.ll2m_unc:	h.ll2m_zlb
+o.ll2m_unc:	h.ll2m_zcf
+o.ll2m_zut:	c.ll2m_zut
+o.ll2m_zut:	h.ll2m_zut
+o.ll2m_zut:	h.ll2m_zlb
+o.ll2m_zut:	h.ll2m_zcf

@@ -1,0 +1,1286 @@
+{
+    "bomFormat": "CycloneDX",
+    "$schema": "http://cyclonedx.org/schema/bom-1.4.schema.json",
+    "specVersion": "1.4",
+    "version": 1,
+    "serialNumber": "urn:uuid:ffff3e60-29ae-11f1-a48d-ee6edb412724",
+    "metadata": {
+        "timestamp": "2026-03-27T07:31:42+00:00",
+        "tools": [
+            {
+                "vendor": "FOSSology",
+                "name": "FOSSology",
+                "version": "4.6.0.145"
+            }
+        ],
+        "component": {
+            "type": "library",
+            "name": "zlib-clone.tar.gz",
+            "mime-type": "application/gzip",
+            "bom-ref": "5",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "F5011B1FC0ADA9C309817E5E30C6AB294D9C3094"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "929E5C76E2F6B9BC7494B4577808DA8F"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "A5574D388DCB2A3D005A9CE4A9361CEF308BD2F33729109F0A2B68F0879C87E2"
+                }
+            ]
+        }
+    },
+    "components": [
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/gzguts.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1172",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "DB5D2FD921C75ADF06C33A794396210CF4CEBE57"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "B5EA590D2EAE7B926EA6F8C847413E30"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "D72F52E6A9D156A23C7C897626B4E5D333CAFEF58B02E3873736B365C4F315D5"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_gzl.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1173",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "F52C10E34D2C70CBF9062F634EDB6ED7DCE00CF9"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "DF31DD27A4EEA2B0AB51AF23BECAC101"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "194496A2144CB041020DD6EFB0651C1FAE8D5E740832D8A18A2B1C35130CB75B"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_ifl.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1174",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "9D1A2594CD7572EA00CB7AE6BEC6865ED0B6AEC5"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "1FE9730B9D3DD76C058D18AA22B671EF"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "687F8F6784EFACBEB4F20DBF735DD1D7C2B9685D27F7160BEEB2331A73B05981"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zlb.pc.cmakein",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1175",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "CE49ED9A4ADB429B674AF10F05F512948B521DDF"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "7C182A80E4E89F28BBB02EF011D1A4A3"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "DE48BF9F1F07E20DD093F22D185C2AD0420D325014DED5D0C993DB718DAAE749"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_dfl.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1176",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "83CA4FB5F9C18914E9406F29E7B6C5CB7039C4FD"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "2BFF3116AA261B73E118CD38EF86334A"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "E4470E8ED1DD132A988EF13ECE50F73B92B8E650325BF98360452AA9A0802280"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zut.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1177",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "0D749EFA7BCFA35EB2C30F23F097BA1DFE23B73C"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "07079B3D4D37DE0699C73F5D204371B6"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "3DDBCB2B68356B4A9ABDF399A3D313BB2F99F3D563D4DDC4E75E49D9FE8216C5"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/Makefile",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1178",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "58DF059BED60818A4B9B578D9A579940AFDAB466"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "8721D9DE30DB5CE686B9B7AF6CD7A11A"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "A5070D20AD7EF103A538D99AA5CCC2D6107CD778916D68B2E934DD12FB6C211A"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_ift.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1179",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "7D7F34F53C0A0176D1E21A3A8F521CFE5BFAC454"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "6484A5D3AEA2F38EE3CAE7AF38B0B8BC"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "B609036BC4B43DE67F6EEFFA1FFFA39C53D0A2957FB0BD63FDC7B8BCBED8195D"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zlb.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1180",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "90242EA992AB62857D287E09EE80B4F29F2EAA60"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "F5534D501FD38D0ACAAD077CCC2BD395"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "D42F6E6225E67F0644741EECD7E0EB70156A7125B293615D2F391E92B60EE437"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/configure",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1181",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "CDB71D09118597B311589F0C34559A787228E20E"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "CCF274A808EE8AA7802ABFF6F7ACF775"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "4AFE602F3EB191095D7E1E378AEAFA1A96B6A146333B52A8696F6493D63CB26C"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_c32.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1182",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "04022CC23E62C9B8281751927D902AFEE33C21CD"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "97E0F8D31B8E31E2A606960160BD6DA4"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "1BFDF299B63DA622466B5865966A758415485C9248BDF075798E105C99F22414"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/test/minigzip.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1184",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "CC2AAEE148C3BAD292AF19AE6844861466231F89"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "8143BCE889F37879ABB2F6B71BCBFFF4"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "F0E2B294319F0995B563F2373F4A5224D170EAA1947CDD525CCEB1C8B4B688BE"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/test/example.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1185",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "FBCFF9D2F4E190147A108859A53810BE35156571"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "157FFFEA78BB9EB7E35C8EC91FB528FE"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "60FEE40E1026818A4A8E7D1C1381D5EFB0B33C6673FB64163570F51A26ED8B30"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/test/infcover.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1186",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "A3BE283BD6DD909C14840AD041E9E3E603C7AA8A"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "C27F5793C31244A91F53099A21229A28"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "FE5C50EA8948D0BE9EC40F6358E9E3C864E4A42C04C98A41BB0EC61B28F8EF0E"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/old/README",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1188",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "35A216082EB8E6F484409B0C43122F9E3E379A6C"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "FFC8ABF1E5A24F6B2812B9A009003433"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "5BBBEDA24EB4BA23A4412E0140811900EF263A4F665FB02531335023E3047874"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/old/descrip.mms",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1189",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "08D803A0FDDDFCD78D88F695C17DD359DDB50E60"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "18B9F82A5B68F3FF049B4B1D94757275"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "A4C952ECB8BFE892503BB2EF316AFD84ACE8B0648209076B8E3A156ECD614A8B"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/old/Makefile.riscos",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1190",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "1F04F2C0D67787B5BD3C074518F82FFA5B8FC8FC"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "2F330D7736A37314F92E09E7FB1C16E0"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "427D6075E3A6D6F663DF83DBD773D57ED4CB7DE8CA670DE6F2895300360A75F1"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/old/Makefile.emx",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1191",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "628956155AC9523A6BD869169FEEEA18EBE2BA34"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "BA31E1859B0D523F7ADBD3AE409000B2"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "264FE804BE7E2EDF20F97D7D34890F65DD4195C05A07E31DD5AA65BE1B3A27E1"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/old/os2/ll2m_zlb.def",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1193",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "E191C12C373F3D85C6E68AEA5B6B82479FAC501A"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "706A80F2389408C9D40D08084F3E14CF"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "41043D517024383B5CDCF86E5A3A5B6E9A372FD56CD4A1A7FD31E77C7BCABF48"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/old/os2/Makefile.os2",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1194",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "D94900538882DF685FFF54D512EF86509805842C"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "359499CD2BEEA4DFB61B5D915A3F02DD"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "159655A1F4A244723539F1D6561614115139A17F31657828210D06AC8F2A3C77"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zcf.h.cmakein",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1195",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "A1EF686945E945767FDD173F750ECC98AE8B4703"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "2AA536293F4FF086FE93D9D47D2CF064"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "2C5A4D6597E3FE593A93C904EF9933E08092F680F46EA22804EDD802733FDFC9"
+                }
+            ],
+            "copyright": "copyright,\"INCOPY\") endif"
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/nintendods/README",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1197",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "F585A53F8A8D0415CBD7166F8C44A11A802EE39C"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "486DD2758187AAEB071F6A0AD5094FDA"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "E362426C47B39FF6A7D6C75C6660B20ABF076CDFA5E1E421716DC629A71AEF95"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/nintendods/Makefile",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1198",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "4B2D315C399A4DB63F6380E9172D93AD0F500EDF"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "7589C1379ED922FFE60A9963C50FFE64"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "EA5823EFE6830132294EDDF2F56DBD7DB8712244C210BB4968C431B1A91BD066"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_a32.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1199",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "B6E28C6E7DC7028F3C6F16DFA7CC123957D3658E"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "0CD5079C21B77AEEE2182C34DC78C7AA"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "7A8B59C9CE643F3268B420430C34EDF0B0001749307F494E9AC753332131D0BA"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zlb.pc.in",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1200",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "CB43D27ACB4C0E5FE14D6D85C1EEFFCEE70C3BD5"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "1F0E5E802BA718D6A966AF5942C108E3"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "368F4E3F4BC2F40AF09E5D0CC36D13C73530EC69AE335CE4C9544F02CF9271E5"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_iff.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1201",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "2DDC7860C2EAF2B5323C7A7D301E6F0720AC1AFF"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "1247714325592EA90C842E7600EB8152"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "DFAFFF3C7B4201A008FB2EB064AF474FB528B08E8C81A85E0D3A89BA794A6BFF"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zcf.h.in",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1202",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "C7B86ED2CD0166F07AA13C7463E515194FBA1CF8"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "988B1D692B398B784F7C6E63289676EA"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "9E731FFFE34B7E4682051DAE1E33ACD4696CF8B487D8CC7DB688A7F3FD0F2D28"
+                }
+            ],
+            "copyright": "copyright,\"INCOPY\") endif"
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_dfl.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1203",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "F27AABA20C895D53EBCB899C83E31DBF7D229E50"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "0C4E88FF18370451D23FA1420D8A6EAC"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "A98DB0ECDC28AEA4858EC29C63B8B07C5B777E5AD2A0C0F69DDAB48ED4C4A070"
+                }
+            ],
+            "copyright": "copyright[] =\nCopyright 1995-2017 LL2M_Dev1 and LL2M_Dev2"
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_tre.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1204",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "401C850DF208C9E91A8755F4F6054978F6BD2E1D"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "598E7474E373B25C1906EF462F2FF241"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "169A9F88881427890E0F022CA9AD2F9F9B7A6E79D63DA01A2E22F89819603E8C"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/Makefile.in",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1205",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "E8740A60E59A706BF26532829BD773F08C9A074C"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "D8C45A8E4BA3C4EA696A7A4A6944FAB6"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "FC0B80871447CD3C668712B9FD692AF174281AD765EB1276CF250F90E22C7B3F"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zlb2ansi",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1206",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "E9859EECF47AE66280573D73969C061989615134"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "381F96B09B247FBE8F4C329A89BD5BD3"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "D316E3E79054F5F9FE921D35F4BBF4BF0A37B859D29D2B34AE4D7D92AFC3E55C"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_ifb.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1207",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "CFA29B8082DE78A39A22F0D2562420D0657CAA5C"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "B9C57B47402652C4243635CA5C0A53F2"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "395939D4166D7A85C4C719BE3ED4C0730E3E8A251D19A28E5468B91C8F082F6D"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zcf.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1208",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "DA23E34E46A5D233F961732B45CF0CCA4BE86477"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "BF58D798E2983B04BE0CD5FE65CB7CA9"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "6E7AB4E642917455ED5ED85B5BB120F9F162E0C0CC17ABE700BF8591BF646806"
+                }
+            ],
+            "copyright": "copyright,\"INCOPY\") endif"
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_ift.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1209",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "7A0DBF96792C3DDA09536A176E1C522EFDA5D94D"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "D6A6B5363DDE62682B73313EF0CD23CB"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "0687B06F362E4EFB9B9AA3756BEB4183E237DE13A0C7BCA5F9B0FF9BE2807A20"
+                }
+            ],
+            "copyright": "copyright[] =\nCopyright 1995-2017 LL2M_Dev2"
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_tre.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1210",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "5CC43C8CB2853C13F90728D26F2E0782EB66DD41"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "6D574483CB57C0D052BDD06D12ACCBAF"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "4F45F084589638BCFAF480C500F22B97E626558A314650C302CE020F06068B0F"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/enough.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1212",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "A08F4155995E24B7F2610EDF2BC51F379CBC76E4"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "E9FC17B294A272D2135C1E4456DFE766"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "521ACD8587A005C69BFBEC6B3B6E793540981D9FBF891BA8115F976DF0F6CF7C"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/gzappend.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1213",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "FC4B0753372BAC7EF5A78B675FC39C54339393DC"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "7D4B023BDBB1C51EAE411289D99A77AE"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "C3A89AD58BC9D06019A147608D93FF6377D64C33505B48DB8EB94C61139A32A2"
+                }
+            ],
+            "copyright": "Copyright (C) 2003, 2012 LL2M_Dev2\\n"
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/zran.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1214",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "CAA3AD61AD11300D2903858F9532661A018A7D8F"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "E27FFD16C6E6E3F3E6F17E194286C046"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "5FADD557664ABEEAAD39AA465B4601BBE78FCDC0499818CA491316FE04D0815A"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/fitblk.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1215",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "A72DA66E2E083F6A1EF706F0E0509EA297F541E6"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "F81B24ED3CF4B37A5CAF6DA5BB49950C"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "C2865FCBE7D418BC287442EA1776BFFC80BFD6D073D2C78801DF31D1C7871D3D"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/gzjoin.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1216",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "601104D5242E5FA51E6F037FAFE2A94C51BE757A"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "79ED424AC32625D4A3CDB7332C0244FC"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "04AA59581C95C05296A5E1B73491C43B17C92F3F8AE8FA5414074B4C70472CE4"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/gun.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1217",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "92FC64D6BAB35FDA6FAED6246074454C64D37236"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "836F666158461DAFBB798864DB208905"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "F034D917DA97B0546FAA4994584B660E5D365568307C594104D569A54D640617"
+                }
+            ],
+            "copyright": "Copyright (C) 2003-2010 LL2M_Dev2\\n\"); fprintf(stderr, \"usage: gun [-t] [file1.gz [file2.Z ...]]\\n\"); return"
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/zpipe.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1218",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "C4FEF5DB7A0FF8A6E2C49E010DEA2A50B1BAC4FD"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "D8DAC3F55A4A8552A19D6C7DA5D2D335"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "473D44D3961BD1826F00A1FDA27C0A75DD48F9AA3AF28481AFAF4329BBE37F64"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/gzlog.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1219",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "0A9BAD7967E7982294BBE832F936DD0443100CEC"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "E35D45C03B799991D41F202720529214"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "8EBC374DC25F840104D1D55465C1AAC696E2CCFF0A2DED206ED3789FCEBF0394"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/gzlog.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1220",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "45AD30CC93630EDB05A4DAB642ABEDA6D0089C7B"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "B964F851C55395FEAB3F7B1550E9E061"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "1FD166068960E3306E5F5E117071DA2CD81CD0ECB263AD8667D65FBA3663A057"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/examples/README.examples",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1221",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "9501DE73D701E85C196C80E247D22A2ED624FCD3"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "9B08D6FD1477BA1A854F7E9A25C6164E"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "70C09FD7D1F314626B25A01CD066B86C01821516773C3FE6F01EB4758A38C22A"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zut.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1222",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "A78E95E7BAA19B6A8506EF540C3C5E46CDA04C81"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "E609B85FD3998903A500C63CCE1EFFC3"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "7093C50E289E8C46B5CB70EFF2C4FD051E86BAF753E268B01D7E78F72C8BA1A5"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_gzc.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1223",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "8A19A136E70CF6769C68AE3D4A580963BDE8B7A3"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "2919F09964D16AE0B7E6CC2861E46744"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "8B0BB6C8EA3A32605F911B9EBDC83D4FDB5EFF807C95A021B7458C615E83E23D"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/make_vms.com",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1224",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "DDE2F9F1A087ADE1EE0BA5C7959B85C41E18400F"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "A19468C2016657791050DA58F80B573D"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "E7103B2A2247F1292718A092E79A2FBA3CBDE6F3F613E9F989719CFC677D5319"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_gzw.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1225",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "83CAEA328C4E19B506CB71C25B39BAB0EA389AA4"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "AF4E70CC3FA63434064ED6F4AF814676"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "BB921079B6D50B2C58BAFCFDA8C55AEF5AA268AA1F9223A929F9DECFFF7065BA"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_zlb.pc",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1226",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "56EBCCDC0897F379E00EEBF5352B06794AF2A188"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "5DF6597F2CA9248D1B66DCB387F57CF3"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "CBEF01394B6622CD93DF4B0EFA35B1580DBFB3354DA58C2C89A906E81717D94C"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_iff.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1227",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "56DCF866579C3B13B47CA09094BD25835419C7CD"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "405ECAD3CA5DB2B2D404B258D482877E"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "151E5D865D7859530082612383FF1611D528CD578F72A5F72716C299511C821B"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/.gitignore",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1228",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "44627DDFB31C2BB457CCB579F34B71CEB3B3B3BB"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "09123227942E14BE4E1B719D76BBEA84"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "65593A4902DB3080E8C3F17D6E64C83DF44E8C894C0ED896D6F58E3DFA010896"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_unc.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1229",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "07B58FF1A13C03D46D3407D4A3D0BE5C945FB2E6"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "E5B2B32F9E5EE31188AF75273B0DE0B0"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "B71D3B9BA410F1B42D5CDFBC5588F9224265F0E9D0403176394A0006738036F1"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_c32.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1230",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "954D0200271473BD300301ED219A73D94B0F1C1E"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "D0B4A0E784CDD7C8C03A5BFC0BE9D3C9"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "2C036533CDD25BA3D326B6DB9B2C4D252E0378E6A9A9A9BE6EF4232E5526A7DD"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_gzr.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1231",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "14A3C61A94A2FFD6DEF88E02A77F1BD59D6F3835"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "0007200EA236EF696BC7568313A2CBB1"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "0BFACE5465A636F5C8A6C1428494CF2A1E4A9141A459F66950F0A9AC53FF384E"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_ifl.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1232",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "A2216C0A5566AF9FD0D24277A4A772933EDFC2F8"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "79105C8592FE74241CA0F1EAFAA52F96"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "B896D34F4055DC4AB1467E5F4B0283D8025EF57F0B76E64375C24DDB6CF58064"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/configure.log",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1233",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "C8F0C4622AFD64E94F7A4C7BEE4FB108CA460D0B"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "B5D98221656B9A4E08A995B9F62187A0"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "707C51A5465F8C88469DFCE3052D20B96AF4B804A1C8C35120CF603A52B2A825"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/inffixed.h",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1234",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "0B73B0EB948327DECDA1DA07432B0E754B41332A"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "BBAA79771A35C3B6C88643E1EFAC4B82"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "3C8CC6271514E81F93A6244F9251A246C59DAE9301903247AB99B95B34D38460"
+                }
+            ]
+        },
+        {
+            "type": "file",
+            "name": "zlib-clone.tar.gz/zlib-clone.tar/zlib-1.2.11-mycode/ll2m_cmp.c",
+            "mime-type": "application/octet-stream",
+            "bom-ref": "5-1235",
+            "scope": "required",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "ECB45CDA41B80E41FDD15E8E2E245879D776745A"
+                },
+                {
+                    "alg": "MD5",
+                    "content": "96D76D5314840A3A23F93B668F8BB5EB"
+                },
+                {
+                    "alg": "SHA-256",
+                    "content": "9E1704E54F0C7B94F074F94B4986835F36569C072CAB0BB2A8547691827FBEAD"
+                }
+            ]
+        }
+    ]
+}

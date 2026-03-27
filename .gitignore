@@ -1,0 +1,6 @@
+*.py
+clone_test.*
+extract_hybrid_ir.py
+hybrid*
+ir*
+*.gz
